@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white">
+
+    <!-- 1. 最上面那张带“Whack A Mole”字样的横幅图（作业包里常见名字我都给你列好了，你用对的那个就行） -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1.2"
+        android:scaleType="centerInside"
+        android:src="@drawable/img_wakamole_text" />     <!-- 如果报红，改成下面这几个试试，直到不红 -->
+
+    <!-- 2. Timer（左） + Score（右）那一行，黑色字体 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tv_timer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Timer: 30"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:gravity="start|center_vertical" />
+
+        <TextView
+            android:id="@+id/tv_score"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Score: 0"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:gravity="end|center_vertical" />
+
+    </LinearLayout>
+
+    <!-- 3. 3×3 地鼠网格（保持你之前已经改好的最新版） -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="5"
+        android:orientation="vertical">
+
+        <!-- 第1行 -->
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="0dp" android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <ImageView android:id="@+id/iv_mole_01" android:tag="0"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:padding="2dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/img_without_mole"
+                android:clickable="true"/>
+
+            <ImageView android:id="@+id/iv_mole_02" android:tag="1"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:padding="2dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/img_without_mole"
+                android:clickable="true"/>
+
+            <ImageView android:id="@+id/iv_mole_03" android:tag="2"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:padding="2dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/img_without_mole"
+                android:clickable="true"/>
+        </LinearLayout>
+
+        <!-- 第2行（复制上面，只改id和tag） -->
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="0dp" android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <ImageView android:id="@+id/iv_mole_04" android:tag="3"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:padding="2dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/img_without_mole"
+                android:clickable="true"/>
+
+            <ImageView android:id="@+id/iv_mole_05" android:tag="4"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:padding="2dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/img_without_mole"
+                android:clickable="true"/>
+
+            <ImageView android:id="@+id/iv_mole_06" android:tag="5"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:padding="2dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/img_without_mole"
+                android:clickable="true"/>
+        </LinearLayout>
+
+        <!-- 第3行 -->
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="0dp" android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <ImageView android:id="@+id/iv_mole_07" android:tag="6"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:padding="2dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/img_without_mole"
+                android:clickable="true"/>
+
+            <ImageView android:id="@+id/iv_mole_08" android:tag="7"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:padding="2dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/img_without_mole"
+                android:clickable="true"/>
+
+            <ImageView android:id="@+id/iv_mole_09" android:tag="8"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:padding="2dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/img_without_mole"
+                android:clickable="true"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
