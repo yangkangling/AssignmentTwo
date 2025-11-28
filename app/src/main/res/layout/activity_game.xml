@@ -5,15 +5,15 @@
     android:orientation="vertical"
     android:background="@android:color/white">
 
-    <!-- 1. 最上面那张带“Whack A Mole”字样的横幅图（作业包里常见名字我都给你列好了，你用对的那个就行） -->
+    <!-- 1. Banner image -->
     <ImageView
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1.2"
         android:scaleType="centerInside"
-        android:src="@drawable/img_wakamole_text" />     <!-- 如果报红，改成下面这几个试试，直到不红 -->
+        android:src="@drawable/img_wakamole_text" />
 
-    <!-- 2. Timer（左） + Score（右）那一行，黑色字体 -->
+    <!-- 2. Timer (left) + Score (right) row, in black font -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -45,14 +45,14 @@
 
     </LinearLayout>
 
-    <!-- 3. 3×3 地鼠网格（保持你之前已经改好的最新版） -->
+    <!-- 3. 3×3 gopher grid -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="5"
         android:orientation="vertical">
 
-        <!-- 第1行 -->
+        <!-- Line 1 -->
         <LinearLayout android:layout_width="match_parent"
             android:layout_height="0dp" android:layout_weight="1"
             android:orientation="horizontal">
@@ -79,7 +79,7 @@
                 android:clickable="true"/>
         </LinearLayout>
 
-        <!-- 第2行（复制上面，只改id和tag） -->
+        <!-- Line 2 -->
         <LinearLayout android:layout_width="match_parent"
             android:layout_height="0dp" android:layout_weight="1"
             android:orientation="horizontal">
@@ -106,7 +106,7 @@
                 android:clickable="true"/>
         </LinearLayout>
 
-        <!-- 第3行 -->
+        <!-- Line 3 -->
         <LinearLayout android:layout_width="match_parent"
             android:layout_height="0dp" android:layout_weight="1"
             android:orientation="horizontal">

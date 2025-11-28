@@ -6,7 +6,7 @@
     android:orientation="vertical"
     android:background="@android:color/white">
 
-    <!-- 大标题：MainActivity -->
+    <!-- Headline: MainActivity -->
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -16,26 +16,23 @@
         android:padding="24dp"
         android:textColor="@android:color/black" />
 
-    <!-- 这里后面会继续放按钮等控件 -->
-    <!-- 目前先留空，等下一步再加 -->
     <ImageView
         android:id="@+id/iv_banner"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="8"
         android:scaleType="centerInside"
-        android:src="@drawable/img_wackamole_banner"
-        android:contentDescription="打地鼠游戏大图" />
+        android:src="@drawable/img_wackamole_banner" />
 
 
-    <!-- 下面这两个按钮用 ConstraintLayout 包起来，作业要求 margin=20dp + weight=2 -->
+    <!-- The two buttons below are wrapped in ConstraintLayout -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="2"
         android:layout_margin="20dp">
 
-        <!-- 开始游戏按钮 -->
+        <!-- start game button -->
         <Button
             android:id="@+id/btn_play"
             android:layout_width="match_parent"
@@ -51,7 +48,7 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintVertical_chainStyle="packed" />
 
-        <!-- 查看排行榜按钮 -->
+        <!-- View leaderboard button -->
         <Button
             android:id="@+id/btn_leaderboard"
             android:layout_width="match_parent"
